@@ -1,0 +1,13 @@
+LICENCAS E AVISOS — KROMIX ULTIMATE 1.7
+
+Este diretório acompanha a publicação do aplicativo.
+
+LibreHardwareMonitorLib 0.9.6 — Mozilla Public License 2.0 (MPL-2.0).
+Consulte MPL-2.0-NOTICE.txt para o projeto e a licença oficial integral.
+
+System.Management 10.0.2 — MIT License.
+Consulte MIT-System.Management-NOTICE.txt para o repositório e o texto oficial.
+
+Os avisos identificam componentes e licenças; os textos oficiais indicados prevalecem.
+O código, textos, identidade visual e assets originais do KROMIX ULTIMATE permanecem
+atribuídos à Kromix Studios, exceto por componentes de terceiros identificados separadamente.

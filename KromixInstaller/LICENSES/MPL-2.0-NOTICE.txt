@@ -1,0 +1,14 @@
+MOZILLA PUBLIC LICENSE 2.0 — LICENÇA DE TERCEIRO
+
+Componente: LibreHardwareMonitorLib 0.9.6
+Titular/projeto: LibreHardwareMonitor contributors
+Licença: Mozilla Public License 2.0 (MPL-2.0).
+
+A licença MPL-2.0 integral e oficial pode ser consultada em:
+https://www.mozilla.org/MPL/2.0/
+
+Código-fonte do componente:
+https://github.com/LibreHardwareMonitor/LibreHardwareMonitor
+
+Este aviso identifica a licença aplicável; ele não substitui o texto oficial da MPL-2.0.
+As condições da licença original prevalecem.

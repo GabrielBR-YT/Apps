@@ -1,0 +1,24 @@
+AVISOS DE TERCEIROS — KROMIX ULTIMATE 1.7.1
+
+1) LibreHardwareMonitorLib 0.9.6
+   NuGet: https://www.nuget.org/packages/LibreHardwareMonitorLib/0.9.6
+   Código-fonte: https://github.com/LibreHardwareMonitor/LibreHardwareMonitor
+   Licença: Mozilla Public License 2.0 (MPL-2.0).
+   Uso no KROMIX: telemetria de CPU/GPU/memória/placa-mãe e controle de ventoinha apenas quando o controlador compatível é explicitamente exposto.
+   Aviso: consulte LICENSES/MPL-2.0-NOTICE.txt para os endereços e identificação da licença oficial.
+
+2) System.Management 10.0.2
+   NuGet: https://www.nuget.org/packages/System.Management/10.0.2
+   Código-fonte: https://github.com/dotnet/runtime
+   Licença: MIT.
+   Uso no KROMIX: leitura local de inventário WMI do Windows (CPU, RAM, GPU, monitor, BIOS, placa-mãe, unidades).
+   Aviso: consulte LICENSES/MIT-System.Management-NOTICE.txt.
+
+3) .NET 8 / WPF no Windows
+   Plataforma de execução e interface fornecidas pela Microsoft. A publicação self-contained pode conter componentes sujeitos à .NET Library License, à licença do Windows SDK e à MIT conforme o arquivo/componente. Consulte LICENSES/DOTNET-WINDOWS-RUNTIME-NOTICE.txt e os termos oficiais indicados.
+
+IMPORTANTE
+- Este arquivo é um inventário de componentes e não substitui as licenças originais.
+- Os componentes de terceiros mantêm seus próprios avisos, direitos e condições.
+- O projeto inclui os endereços para as licenças integrais e repositórios oficiais.
+- As informações de sensores dependem do hardware, firmware, driver e permissões locais.

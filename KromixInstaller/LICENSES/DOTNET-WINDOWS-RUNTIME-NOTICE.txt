@@ -1,0 +1,18 @@
+AVISO DE LICENCIAMENTO — .NET 8 / WPF NO WINDOWS
+
+O KROMIX ULTIMATE é publicado como aplicativo .NET 8 para Windows e pode incluir
+componentes do runtime e do WPF no executável independente. A distribuição do .NET
+para Windows utiliza mais de uma licença, dependendo do componente.
+
+Consulte os termos oficiais e os avisos correspondentes da Microsoft:
+- Licenciamento do .NET no Windows:
+  https://github.com/dotnet/core/blob/main/license-information-windows.md
+- .NET Library License:
+  https://dotnet.microsoft.com/dotnet_library_license.htm
+- Licença do Windows SDK:
+  https://learn.microsoft.com/legal/windows-sdk/license
+- Licença MIT do código-fonte e pacotes .NET:
+  https://github.com/dotnet/dotnet/blob/main/LICENSE.TXT
+
+Este aviso é informativo e não substitui os textos de licença oficiais. Os termos
+específicos das bibliotecas NuGet estão indicados nos avisos individuais desta pasta.

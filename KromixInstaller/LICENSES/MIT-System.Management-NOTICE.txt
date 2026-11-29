@@ -1,0 +1,11 @@
+MIT LICENSE — AVISO DE TERCEIRO
+
+Componente: System.Management 10.0.2
+Fornecedor: Microsoft / .NET Foundation contributors
+Licença indicada pelo NuGet: MIT.
+
+Texto da licença e repositório oficial podem ser consultados em:
+https://github.com/dotnet/runtime
+https://www.nuget.org/packages/System.Management/10.0.2
+
+O componente permanece sujeito à licença MIT original e aos avisos de seus titulares.

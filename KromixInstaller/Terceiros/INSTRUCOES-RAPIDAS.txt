@@ -1,0 +1,34 @@
+KROMIX ULTIMATE 1.7.1 — INSTRUÇÕES RÁPIDAS
+
+1. Extraia o ZIP inteiro.
+2. Execute PUBLICAR-EXE.bat em Windows 10/11 x64 com o .NET 8 SDK x64.
+3. Na primeira compilação, mantenha a internet ativa para restaurar LibreHardwareMonitorLib e System.Management.
+4. O EXE fica em KROMIX-ULTIMATE-EXE\KROMIX ULTIMATE.exe.
+
+RECURSOS:
+- Jogos: bibliotecas Steam, steam://run/APPID, -applaunch APPID, manifests Epic/Fortnite, Roblox/Bloxstrap, pastas conhecidas, atalhos e ADICIONAR EXE.
+- Hardware: CPU, GPU, VRAM, RAM, temperaturas, clocks e RPM quando os sensores expõem os dados.
+- Fan Control: velocidades manuais para controladores compatíveis (35–100%), modo AUTO e tentativa de retorno automático ao fechar o app.
+- Energia: cria/ativa o plano personalizado KromixMAX e guarda o plano anterior para restauração.
+- HDR FORCE / FORCE RTX: prévias de 6 segundos e tentativa de reversão sem confirmação.
+
+LIMITES:
+- Nenhum scanner encontra literalmente todos os jogos; alguns caminhos protegidos ou instalações personalizadas precisam ser adicionados manualmente.
+- Nem todos os PCs expõem sensores ou permitem controle manual de ventoinhas. Sensor indisponível não significa defeito.
+- O KROMIX não força tensão, clocks, overclock, undervolt ou velocidades fora de 35–100%; não garante FPS extra.
+- Drivers são escolhidos manualmente nos sites oficiais.
+- O plano KromixMAX pode aumentar consumo, temperatura e ruído; restaure o plano anterior se não gostar do comportamento.
+
+Leia LEIA-ME.txt antes de aplicar o controle manual de ventoinhas ou o plano KromixMAX.
+
+MANTIDO DA VERSÃO 1.6:
+- Preferências com salvamento em settings.json.
+- Pergunta opcional na primeira execução sobre iniciar com Windows e manutenção leve.
+- Controle do volume principal e botão Mudo.
+- Página Ajuda e dicas e botão Créditos.
+- Otimizações reversíveis de efeitos visuais e transparência.
+- Plano de energia chamado KromixMAX; instalações antigas “KromixMAX Desmp” são reconhecidas para migração.
+- A limpeza forçada do cache/standby da RAM não é oferecida, pois o Windows gerencia essa memória e limpá-la pode causar recarregamentos.
+
+
+NOVO NA VERSÃO 1.7.1: inclui Especificacoes do PC, inventario de SSDs/HDs, 30 atalhos de diagnostico, icone ICO incorporado, avisos de licencas e criador do instalador Setup. Consulte LEIA-ME.txt para detalhes.

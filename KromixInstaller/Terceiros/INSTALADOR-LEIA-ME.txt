@@ -1,0 +1,18 @@
+INSTALADOR — KROMIX ULTIMATE 1.7
+================================
+
+Há dois modos de instalação incluídos:
+
+1) INSTALAR-KROMIX.bat
+   Usa o EXE já publicado em KROMIX-ULTIMATE-EXE e instala no perfil do usuário,
+   cria atalhos no Menu Iniciar e na Área de Trabalho. Não solicita administrador.
+
+2) KROMIX-ULTIMATE-SETUP.iss + CRIAR-INSTALLER.bat
+   Gera um instalador Setup.exe com assistente. Para compilar, instale o .NET 8 SDK
+   x64 e o Inno Setup 6 ou superior. O script publica o app e inclui o EXE, os
+   avisos TERCEIROS.txt e a pasta LICENSES no Setup.
+
+Antes de usar qualquer método, execute PUBLICAR-EXE.bat ou CRIAR-INSTALLER.bat.
+O arquivo Setup.exe final será criado em INSTALLER\KROMIX-ULTIMATE-Setup-1.7.1.exe.
+
+O assistente instala por usuário e não exige privilégios de administrador.
